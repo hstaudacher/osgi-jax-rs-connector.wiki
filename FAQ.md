@@ -8,3 +8,6 @@
 You have two options:
 * Install the [Eclipse Maven Tooling](http://www.eclipse.org/m2e/) and run the launch config [JAX-RS Connector Build.launch](https://github.com/hstaudacher/osgi-jax-rs-connector/blob/master/build/com.eclipsesource.jaxrs.build/JAX-RS%20Connector%20Build.launch).
 * Step into `build/com.eclipsesource.jaxrs.build/` folder and execute `mvn clean verify`
+
+### How can I change the `/services` root path?
+By default the publisher registers the services using the context path `/services`. This means an OSGi service that is annotated with `@Path( "/foo" )` will be available using the path `/services/foo`. This context path is configurable using the OSGi configuration admin. You can configure the service using the service.pid `com.eclipsesource.jaxrs.connector` and the property `root` to define a custom path.
