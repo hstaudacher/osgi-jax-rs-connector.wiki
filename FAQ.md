@@ -11,3 +11,6 @@ You have two options:
 
 ### How can I change the `/services` root path?
 By default the publisher registers the services using the context path `/services`. This means an OSGi service that is annotated with `@Path( "/foo" )` will be available using the path `/services/foo`. This context path is configurable using the OSGi configuration admin. You can configure the service using the service.pid `com.eclipsesource.jaxrs.connector` and the property `root` to define a custom path.
+
+### How do I get the status code from failed requests
+The JAX-RS consumer throws a `RequestException` when the server returns a 4xx or 5xx status. The `RequestException` has methods to get information about the failed request.
