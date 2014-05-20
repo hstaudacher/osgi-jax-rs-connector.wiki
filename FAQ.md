@@ -14,3 +14,6 @@ By default the publisher registers the services using the context path `/service
 
 ### How do I get the status code from failed requests?
 The JAX-RS consumer throws a `RequestException` when the server returns a 4xx or 5xx status. The `RequestException` has methods to get information about the failed request.
+
+### Why do I have to use Java 7?
+With Jersey 2.7 the Jersey team decided to compile the library using Java 7, see the [changelog](https://jersey.java.net/documentation/2.7/user-guide.html#mig-2.7). For this reason the connector bundles also need to use Java 7.
