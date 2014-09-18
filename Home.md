@@ -10,3 +10,4 @@
 * [Consumer Explained (Plain Java](http://eclipsesource.com/blogs/2012/11/28/consuming-rest-services-in-osgi-the-cool-way/)
 * [Consumer Explained (with OSGi](http://eclipsesource.com/blogs/2012/11/27/consuming-rest-services-in-java-the-cool-way/)
 * [Using Eclipse Virgo](https://github.com/hstaudacher/osgi-jax-rs-connector/wiki/Using-the-OSGi-JAX-RS-Connector-in-Virgo)
+* [Using Security with Spring](https://github.com/hstaudacher/osgi-jax-rs-connector/wiki/Using-OSGi-JAX-RS-Connector-Security-with-Spring)
