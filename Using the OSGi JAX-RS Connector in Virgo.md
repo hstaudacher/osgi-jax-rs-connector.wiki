@@ -1,4 +1,3 @@
-# Using the OSGi JAX-RS Connector in Virgo
 > This HowTo was written by @thilker. Please contact him if you have any questions.
 
 ## Setting up the Virgo Server
