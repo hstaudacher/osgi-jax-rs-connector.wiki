@@ -1,7 +1,7 @@
 # OSGi - JAX-RS Security
-An OSGi friendly integration of Jersey's/JAX-RS security features comes with the bundle `com.eclipsesource.jaxrs.provider.security`. This bundle provides two interfaces that needs to be implemented an registered as OSGi services:
-* `com.eclipsesource.jaxrs.provider.security.AuthenticationHandler`: For handling authentication.
-* `com.eclipsesource.jaxrs.provider.security.AuthorizationHandler`: For handling authorization.
+An OSGi friendly integration of Jersey's/JAX-RS security features comes with the bundle `com.eclipsesource.jaxrs.provider.security`. This bundle provides two interfaces that needs to be implemented and registered as OSGi services:
+* [`com.eclipsesource.jaxrs.provider.security.AuthenticationHandler`](https://github.com/hstaudacher/osgi-jax-rs-connector/blob/master/bundles/com.eclipsesource.jaxrs.provider.security/src/com/eclipsesource/jaxrs/provider/security/AuthenticationHandler.java): For handling authentication.
+* [`com.eclipsesource.jaxrs.provider.security.AuthorizationHandler`](https://github.com/hstaudacher/osgi-jax-rs-connector/blob/master/bundles/com.eclipsesource.jaxrs.provider.security/src/com/eclipsesource/jaxrs/provider/security/AuthorizationHandler.java): For handling authorization.
 To see an example implementation of these interfaces take a look at the example [`SecurityHandler](https://github.com/hstaudacher/osgi-jax-rs-connector/blob/master/examples/com.eclipsesource.jaxrs.security.example/src/com/eclipsesource/jaxrs/security/example/SecurityHandler.java).
 
 # Integration
