@@ -17,3 +17,6 @@ The JAX-RS consumer throws a `RequestException` when the server returns a 4xx or
 
 ### Why do I have to use Java 7?
 With Jersey 2.7 the Jersey team decided to compile the library using Java 7, see the [changelog](https://jersey.java.net/documentation/2.7/user-guide.html#mig-2.7). For this reason the connector bundles also need to use Java 7.
+
+### How can I change the ServiceTracker filter?
+The connector uses an AllServiceTracker which tracks all services and publishes them as resources if possible. If you would like to limit the services tracked you can implement your own [`ResourceFilter`](https://github.com/hstaudacher/osgi-jax-rs-connector/blob/master/bundles/com.eclipsesource.jaxrs.publisher/src/com/eclipsesource/jaxrs/publisher/ResourceFilter.java) and register it as a service. Please note that it must be available in the container before the publisher starts.
