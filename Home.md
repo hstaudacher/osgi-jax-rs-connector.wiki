@@ -12,3 +12,4 @@
 * [Using Eclipse Virgo](https://github.com/hstaudacher/osgi-jax-rs-connector/wiki/Using-the-OSGi-JAX-RS-Connector-in-Virgo)
 * [Using Security with Spring](https://github.com/hstaudacher/osgi-jax-rs-connector/wiki/Using-OSGi-JAX-RS-Connector-Security-with-Spring)
 * [Using Apache Karaf Blog](http://blog.ieugen.ro/2014/10/modular-rest-applications-with-karaf.html) and [example with detailed README](https://github.com/hstaudacher/osgi-jax-rs-connector/tree/master/examples/karaf-integration)
+* [Swagger Integration](https://github.com/hstaudacher/osgi-jax-rs-connector/wiki/Swagger-Integration)
