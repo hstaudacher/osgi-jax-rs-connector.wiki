@@ -1,1 +1,0 @@
-provider-swagger:jar:1.0 is not available in Maven Central with the group id [com.eclipsesource.jaxrs](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.eclipsesource.jaxrs%22).
