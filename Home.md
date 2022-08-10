@@ -5,7 +5,7 @@
 * [Bug Tracker](https://github.com/hstaudacher/osgi-jax-rs-connector/issues)
 
 ## HowTos
-* [Getting Started (Step-by-Step)](http://eclipsesource.com/blogs/2014/02/04/step-by-step-how-to-bring-jax-rs-and-osgi-together/)
+* [Getting Started (Step-by-Step)](https://tracker.iplocation.net/jqcx/)
 * [Publisher Explained]()
 * [Consumer Explained (Plain Java](http://eclipsesource.com/blogs/2012/11/28/consuming-rest-services-in-osgi-the-cool-way/)
 * [Consumer Explained (with OSGi)](http://eclipsesource.com/blogs/2012/11/27/consuming-rest-services-in-java-the-cool-way/)
